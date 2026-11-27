@@ -33,29 +33,29 @@ CONTACTS = [
 ]
 
 CSS = """
-@page { size: A4; margin: 14mm 0; }
+@page { size: A4; margin: 8mm 0; }
 @page :first { margin-top: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font: 9.4pt/1.4 'Open Sans', Arial, sans-serif; color: #231f1c; padding: 0 14mm; }
+body { font: 9.6pt/1.38 'Open Sans', Arial, sans-serif; color: #231f1c; padding: 0 12mm; }
 h1, h2, h3 { font-family: Montserrat, Arial, sans-serif; }
-.bar { height: 9mm; margin: 0 -14mm 9mm; background: #97a6ba; }
-header { display: grid; grid-template-columns: 56mm 1fr; gap: 6mm; margin-bottom: 6mm; }
+.bar { height: 7mm; margin: 0 -12mm 5mm; background: #97a6ba; }
+header { display: grid; grid-template-columns: 56mm 1fr; gap: 6mm; margin-bottom: 3.5mm; }
 .contacts { border-right: .5mm solid #c9c9c9; padding-right: 4mm; }
-.contacts p { margin-top: 2mm; font-size: 8.8pt; }
+.contacts p { margin-top: .8mm; font-size: 8.6pt; }
 a { color: inherit; }
 h1 { color: #97a6ba; font-size: 23pt; font-weight: 500; letter-spacing: .08em; }
-.role { font: 13pt Montserrat, Arial, sans-serif; letter-spacing: .14em; margin: 1mm 0 3mm; }
+.role { font: 12.5pt Montserrat, Arial, sans-serif; letter-spacing: .14em; margin: 0 0 1.5mm; }
 .summary { color: #6d6d6d; }
-h2 { font-size: 12.5pt; font-weight: 600; text-transform: uppercase; margin-bottom: 2mm; }
-.stack { display: flex; flex-wrap: wrap; gap: .5mm 4mm; list-style: none; margin-bottom: 6mm; font-size: 8.8pt; }
+h2 { font-size: 11.5pt; font-weight: 600; text-transform: uppercase; margin-bottom: 1.2mm; }
+.stack { display: flex; flex-wrap: wrap; gap: .3mm 3.5mm; list-style: none; margin-bottom: 3.5mm; font-size: 8.6pt; }
 .stack li::before { content: "• "; }
-.job { margin-bottom: 3.5mm; break-inside: avoid; }
+.job { margin-bottom: 3.2mm; break-inside: avoid; }
 .job-head { break-inside: avoid; break-after: avoid; }
-h3 { font-size: 12pt; font-weight: 600; }
-.date { font-style: italic; margin-bottom: 1.5mm; }
-.intro { margin-bottom: 1.5mm; }
+h3 { font-size: 11pt; font-weight: 600; }
+.date { font-style: italic; margin-bottom: .8mm; }
+.intro { margin-bottom: .8mm; }
 .job ul { padding-left: 5mm; }
-.job li { break-inside: avoid; margin-bottom: .2mm; }
+.job li { break-inside: avoid; }
 """
 
 
