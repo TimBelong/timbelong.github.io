@@ -702,13 +702,6 @@ input:checked+.slider:before {
     white-space: nowrap;
 }
 
-.expirience_item > p {
-    margin-top: 16px;
-    font-size: 0.95rem;
-    line-height: 1.6;
-    color: var(--text-color);
-}
-
 .expirience_item h4 {
     font-size: 1.1rem;
     font-weight: 600;
